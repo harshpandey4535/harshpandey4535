@@ -2,6 +2,8 @@
 
 **Final-year B.Tech CSE (Data Science) student | Data analytics & machine learning | Web development**
 
+**[Explore my 3D portfolio](https://harsh-pandey-portfolio-nu.vercel.app/)** · [Projects and live demos](https://harsh-pandey-portfolio-nu.vercel.app/work/) · [Résumé](https://harsh-pandey-portfolio-nu.vercel.app/assets/Harsh-Pandey-Resume.pdf)
+
 I am pursuing Computer Science and Engineering with a specialization in Data Science at Teerthanker Mahaveer University (2023–2027). My projects combine data analysis, machine learning and full-stack application development. I completed a 125-hour remote Data Analytics internship at TCS iON, working on retail demand forecasting.
 
 I'm also starting to offer **AI-assisted freelance website development** for small businesses in India and internationally.
