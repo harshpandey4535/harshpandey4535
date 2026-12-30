@@ -37,4 +37,4 @@ I focus on straightforward, agreed-scope projects and work with AI tools to assi
 
 I'm open to internships and entry-level opportunities in data science, analytics and software development, as well as small freelance website projects.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/harsh-pandey-data/)
+[Email me at harshpandey192005@gmail.com](mailto:harshpandey192005@gmail.com) · [Connect with me on LinkedIn](https://www.linkedin.com/in/harsh-pandey-data/)
